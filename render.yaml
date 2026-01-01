@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: whatsapp-news-bot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    disk:
+      name: auth_info_storage
+      mountPath: /opt/render/project/src/auth_info
+      sizeGB: 1
+
